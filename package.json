@@ -1,0 +1,19 @@
+{
+  "name": "sharepoint-sync",
+  "version": "1.0.0",
+  "description": "Automated SharePoint ↔ Obsidian project sync",
+  "type": "module",
+  "scripts": {
+    "sync-api": "node scripts/sync-api.js",
+    "sync-csv": "bash scripts/sharepoint-sync-csv.sh",
+    "test": "node tests/test-sync.js"
+  },
+  "dependencies": {
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "@azure/identity": "^4.0.0",
+    "dotenv": "^16.4.5",
+    "csv-parse": "^5.5.5",
+    "csv-stringify": "^6.5.0"
+  },
+  "devDependencies": {}
+}
